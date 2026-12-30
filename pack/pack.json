@@ -559,5 +559,10 @@
   "audio": {
     "voice": "fa_IR-ganji_adabi-medium",
     "version": 2
+  },
+  "storyFirst": {
+    "learnSize": 4,
+    "readReady": 0.85,
+    "tapCap": 3
   }
 }
